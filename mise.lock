@@ -10,6 +10,12 @@ checksum_source = "mise-versions"
 url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-linux-arm64"
 url_api = "https://api.github.com/repos/tailwindlabs/tailwindcss/releases/assets/717514860"
 
+[tools."aqua:tailwindlabs/tailwindcss"."platforms.linux-arm64-musl"]
+checksum = "sha256:564dad3028c029b0c69042c66a7a79873ed7289b73fcb7b37973fbf79cb9a32f"
+checksum_source = "mise-versions"
+url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-linux-arm64-musl"
+url_api = "https://api.github.com/repos/tailwindlabs/tailwindcss/releases/assets/717514861"
+
 [tools."aqua:tailwindlabs/tailwindcss"."platforms.linux-x64"]
 checksum = "sha256:e47695cee3f0d90623a91f3939b08bdee610eb5ad99340adff9d4145b284d6cc"
 checksum_source = "mise-versions"
@@ -46,7 +52,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-macos-x64"
 url_api = "https://api.github.com/repos/tailwindlabs/tailwindcss/releases/assets/717515288"
 
+[tools."aqua:tailwindlabs/tailwindcss"."platforms.macos-x64-baseline"]
+checksum = "sha256:a63702686a3ed048b3135d84a73be49ea9d47f880c9b20e54b3ef60934ad8cdf"
+checksum_source = "mise-versions"
+url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-macos-x64"
+url_api = "https://api.github.com/repos/tailwindlabs/tailwindcss/releases/assets/717515288"
+
 [tools."aqua:tailwindlabs/tailwindcss"."platforms.windows-x64"]
+checksum = "sha256:2803583268c53f4713e89943e211081fddb186c0a4a7d07b5c342c6ae853ec95"
+checksum_source = "mise-versions"
+url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-windows-x64.exe"
+url_api = "https://api.github.com/repos/tailwindlabs/tailwindcss/releases/assets/717515565"
+
+[tools."aqua:tailwindlabs/tailwindcss"."platforms.windows-x64-baseline"]
 checksum = "sha256:2803583268c53f4713e89943e211081fddb186c0a4a7d07b5c342c6ae853ec95"
 checksum_source = "mise-versions"
 url = "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-windows-x64.exe"
@@ -120,6 +138,12 @@ checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332057"
 
+[tools.gitleaks."platforms.linux-arm64-musl"]
+checksum = "sha256:e4a487ee7ccd7d3a7f7ec08657610aa3606637dab924210b3aee62570fb4b080"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332057"
+
 [tools.gitleaks."platforms.linux-x64"]
 checksum = "sha256:551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
 checksum_source = "mise-versions"
@@ -156,7 +180,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_darwin_x64.tar.gz"
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332053"
 
+[tools.gitleaks."platforms.macos-x64-baseline"]
+checksum = "sha256:dfe101a4db2255fc85120ac7f3d25e4342c3c20cf749f2c20a18081af1952709"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_darwin_x64.tar.gz"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332053"
+
 [tools.gitleaks."platforms.windows-x64"]
+checksum = "sha256:d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378333178"
+
+[tools.gitleaks."platforms.windows-x64-baseline"]
 checksum = "sha256:d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"
 checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip"
@@ -167,6 +203,12 @@ version = "0.6.9"
 backend = "aqua:tmccombs/hcl2json"
 
 [tools.hcl2json."platforms.linux-arm64"]
+checksum = "sha256:8632b8545c513238a1cfa637fa9deb8a664540d8b302115e6fdd2ec47f5fff51"
+checksum_source = "mise-versions"
+url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/tmccombs/hcl2json/releases/assets/388553492"
+
+[tools.hcl2json."platforms.linux-arm64-musl"]
 checksum = "sha256:8632b8545c513238a1cfa637fa9deb8a664540d8b302115e6fdd2ec47f5fff51"
 checksum_source = "mise-versions"
 url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_linux_arm64.tar.gz"
@@ -208,7 +250,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/tmccombs/hcl2json/releases/assets/388553517"
 
+[tools.hcl2json."platforms.macos-x64-baseline"]
+checksum = "sha256:28327ea2371630b33ab050684f62fb0c4ae08bd5f041ff7d87f8bd81d5188819"
+checksum_source = "mise-versions"
+url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/tmccombs/hcl2json/releases/assets/388553517"
+
 [tools.hcl2json."platforms.windows-x64"]
+checksum = "sha256:5e0ca725336500a4136b8ef6cabd09eae67f2df2e692653cb2eea087465920fd"
+checksum_source = "mise-versions"
+url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_windows_amd64.zip"
+url_api = "https://api.github.com/repos/tmccombs/hcl2json/releases/assets/388553495"
+
+[tools.hcl2json."platforms.windows-x64-baseline"]
 checksum = "sha256:5e0ca725336500a4136b8ef6cabd09eae67f2df2e692653cb2eea087465920fd"
 checksum_source = "mise-versions"
 url = "https://github.com/tmccombs/hcl2json/releases/download/v0.6.9/hcl2json_windows_amd64.zip"
@@ -219,6 +273,12 @@ version = "1.33.1"
 backend = "aqua:zizmorcore/zizmor"
 
 [tools.zizmor."platforms.linux-arm64"]
+checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
+provenance = "github-attestations"
+
+[tools.zizmor."platforms.linux-arm64-musl"]
 checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
 url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
@@ -260,7 +320,19 @@ url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655956"
 provenance = "github-attestations"
 
+[tools.zizmor."platforms.macos-x64-baseline"]
+checksum = "sha256:8b609d38243c6dd6ddd29bf93d02d886eb507383fe4735b1cde73e66e4de4f29"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655956"
+provenance = "github-attestations"
+
 [tools.zizmor."platforms.windows-x64"]
+checksum = "sha256:f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655954"
+provenance = "github-attestations"
+
+[tools.zizmor."platforms.windows-x64-baseline"]
 checksum = "sha256:f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b"
 url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655954"
